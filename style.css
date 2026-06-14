@@ -1,0 +1,242 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+/* HERO SECTION */
+
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(
+135deg,
+#050816,
+#071b3a,
+#0b2b59
+);
+}
+
+.logo{
+width:220px;
+margin-bottom:20px;
+filter:
+drop-shadow(0 0 10px #00bfff)
+drop-shadow(0 0 20px #00bfff)
+drop-shadow(0 0 30px #00bfff);
+}
+
+.hero h1{
+font-size:4rem;
+color:white;
+text-shadow:
+0 0 10px #00bfff,
+0 0 20px #00bfff,
+0 0 40px #00bfff;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:1.2rem;
+color:#d1d5db;
+margin-bottom:25px;
+}
+
+/* BUTTONS */
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+margin:10px;
+text-decoration:none;
+border-radius:50px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.call-btn{
+background:#00bfff;
+color:white;
+box-shadow:0 0 20px #00bfff;
+}
+
+.call-btn:hover{
+transform:translateY(-4px);
+box-shadow:0 0 35px #00bfff;
+}
+
+.whatsapp-btn{
+background:#25D366;
+color:white;
+box-shadow:0 0 20px #25D366;
+}
+
+.whatsapp-btn:hover{
+transform:translateY(-4px);
+}
+
+/* SECTION */
+
+section{
+padding:80px 20px;
+}
+
+section h2{
+text-align:center;
+font-size:2.2rem;
+margin-bottom:40px;
+color:#00bfff;
+text-shadow:0 0 10px #00bfff;
+}
+
+/* SERVICES */
+
+.service-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1200px;
+margin:auto;
+}
+
+.card{
+background:#0f172a;
+padding:25px;
+border-radius:15px;
+border:1px solid #00bfff;
+box-shadow:0 0 15px rgba(0,191,255,.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 25px #00bfff;
+}
+
+.card h3{
+margin-bottom:10px;
+color:#00bfff;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+gap:15px;
+max-width:1200px;
+margin:auto;
+}
+
+.gallery img{
+width:100%;
+height:280px;
+object-fit:cover;
+border-radius:15px;
+border:2px solid #00bfff;
+box-shadow:0 0 15px #00bfff;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.03);
+}
+
+/* WHY CHOOSE US */
+
+.features{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1200px;
+margin:auto;
+}
+
+.feature-box{
+background:#0f172a;
+padding:25px;
+border-radius:15px;
+text-align:center;
+border:1px solid #00bfff;
+}
+
+/* CONTACT */
+
+.contact{
+max-width:800px;
+margin:auto;
+text-align:center;
+background:#0f172a;
+padding:40px;
+border-radius:20px;
+border:1px solid #00bfff;
+box-shadow:0 0 20px rgba(0,191,255,.3);
+}
+
+.contact p{
+font-size:1.1rem;
+margin:10px 0;
+}
+
+/* FLOATING WHATSAPP */
+
+.floating-whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:60px;
+height:60px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:28px;
+text-decoration:none;
+color:white;
+box-shadow:0 0 20px #25D366;
+z-index:999;
+}
+
+/* FOOTER */
+
+footer{
+background:#020617;
+padding:20px;
+text-align:center;
+margin-top:50px;
+border-top:1px solid #00bfff;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.logo{
+width:160px;
+}
+
+section h2{
+font-size:1.8rem;
+}
+
+}
